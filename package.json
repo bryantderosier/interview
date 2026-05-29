@@ -1,0 +1,27 @@
+{
+  "name": "coding-tests",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:backend:01": "pnpm --dir backend-01 test",
+    "test:backend:02": "pnpm --dir backend-02 test",
+    "test:backend:03": "pnpm --dir backend-03 test",
+    "test:backend:04": "pnpm --dir backend-04 test",
+    "test:frontend:01": "pnpm --dir frontend-01 test",
+    "test:frontend:02": "pnpm --dir frontend-02 test",
+    "test:frontend:03": "pnpm --dir frontend-03 test",
+    "test:frontend:04": "pnpm --dir frontend-04 test",
+    "test:agentic-app": "pnpm --dir agentic-app test",
+    "typecheck:backend:01": "pnpm --dir backend-01 typecheck",
+    "typecheck:backend:02": "pnpm --dir backend-02 typecheck",
+    "typecheck:backend:03": "pnpm --dir backend-03 typecheck",
+    "typecheck:backend:04": "pnpm --dir backend-04 typecheck",
+    "typecheck:frontend:01": "pnpm --dir frontend-01 typecheck",
+    "typecheck:frontend:02": "pnpm --dir frontend-02 typecheck",
+    "typecheck:frontend:03": "pnpm --dir frontend-03 typecheck",
+    "typecheck:frontend:04": "pnpm --dir frontend-04 typecheck",
+    "typecheck:agentic-app": "pnpm --dir agentic-app typecheck"
+  },
+  "packageManager": "pnpm@10.33.4+sha512.1c67b3b359b2d408119ba1ed289f34b8fc3c6873412bec6fd264fbdc82489e510fcbecb9ce9d22dae7f3b76269d8441046014bdca53b9979cd7a561ad631b800"
+}
