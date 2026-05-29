@@ -1,4 +1,4 @@
-# First Horizon Interview Tests
+# Interview Tests
 
 This repository is intended to hold a small library of interview tests. Each implementation test should be small enough to complete during a 30-45 minute interview, with the actual coding portion taking about 5-10 minutes. Code review and agentic coding tests should take about 10-15 minutes.
 
